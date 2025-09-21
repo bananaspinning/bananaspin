@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>BANANA BLAST (BNNA) — Meme Coin</title>
+  <meta name="description" content="BANANA BLAST (BNNA) — the meme coin that fuels rockets with bananas. Pump.fun launch, zero tax, community-powered." />
+  <meta property="og:title" content="BANANA BLAST (BNNA)" />
+  <meta property="og:description" content="One banana… to blast them all! Join the jungle." />
+  <meta property="og:image" content="" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <style>
+    :root{
+      --bg0:#0f1115; --bg1:#171a20; --txt:#f7f7f7;
+      --gold:#ffd84d; --accent:#ff8a00; --muted:#9aa0a6; --card:#1f242c;
+    }
+    *{box-sizing:border-box}
+    html,body{margin:0;background:linear-gradient(180deg,var(--bg0),var(--bg1));color:var(--txt);font-family:Inter,system-ui,Segoe UI,Roboto,Arial,sans-serif;line-height:1.55}
+    a{color:var(--gold);text-decoration:none}
+    .wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+    header.hero{
+      text-align:center;padding:96px 0 72px;position:relative;overflow:hidden
+    }
+    header.hero::before{
+      content:"";position:absolute;inset:-20%;background:
+        radial-gradient(60% 60% at 50% 30%, rgba(255,216,77,.15), transparent 60%),
+        radial-gradient(40% 40% at 80% 20%, rgba(255,138,0,.12), transparent 60%);
+      filter:blur(30px);z-index:-1
+    }
+    .title{font-size:clamp(38px,7vw,72px);margin:0 0 8px;color:var(--gold);text-shadow:0 6px 28px rgba(0,0,0,.35)}
+    .tag{font-size:clamp(16px,2.5vw,22px);opacity:.95;margin:10px 0 22px}
+    .badge{display:inline-block;background:#0006;border:1px solid #ffffff22;color:#fff;padding:6px 10px;border-radius:999px;font-size:14px;margin:8px}
+    .btn{display:inline-block;background:var(--accent);color:#fff;font-weight:800;padding:14px 26px;border-radius:12px;box-shadow:0 10px 30px rgba(255,138,0,.45);transition:transform .12s, box-shadow .2s, background .2s}
+    .btn:hover{transform:translateY(-2px);box-shadow:0 18px 40px rgba(255,138,0,.6)}
+    .cta{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin-top:12px}
+    section{padding:72px 0;border-top:1px solid #ffffff10}
+    h2{margin:0 0 12px;font-size:clamp(26px,4.6vw,40px);color:var(--gold)}
+    p.muted{color:var(--muted)}
+    .grid{display:grid;gap:18px}
+    .cards{grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+    .card{background:var(--card);border:1px solid #ffffff12;border-radius:16px;padding:18px}
+    .mono{font-family:ui-monospace,Menlo,Consolas,monospace;background:#11161d;border:1px solid #ffffff15;border-radius:8px;padding:2px 8px}
+    ol.how{margin:8px 0 0 18px}
+    .gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}
+    .ph{aspect-ratio:1/1;border-radius:14px;border:1px dashed #ffffff2a;display:grid;place-items:center;color:#ccc;background:#151a22}
+    .live{aspect-ratio:16/9;border-radius:12px;border:1px solid #ffffff12;overflow:hidden;background:#000}
+    footer{padding:36px 0;text-align:center;color:var(--muted)}
+    details{background:var(--card);border:1px solid #ffffff12;border-radius:12px;padding:12px;margin:10px 0}
+  </style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <h1 class="title">BANANA BLAST <span class="badge">BNNA</span></h1>
+    <p class="tag">One banana… to blast them all! From the jungle to the moon 🍌🚀</p>
+
+    <!-- Replace hrefs with your real links -->
+    <div class="cta">
+      <a class="btn" href="https://pump.fun" target="_blank" rel="noopener">BUY ON PUMP.FUN</a>
+      <a class="btn" href="#" target="_blank" rel="noopener">Join Telegram</a>
+      <a class="btn" href="#" target="_blank" rel="noopener">Follow on X</a>
+    </div>
+    <p class="muted" style="margin-top:10px">CA: <span class="mono">PASTE_YOUR_CONTRACT_HERE</span></p>
+  </div>
+</header>
+
+<section>
+  <div class="wrap">
+<h2>What is Banana Blast?</h2>
+    <p>BNNA is a pure meme coin: bananas are rocket fuel and the community flies the ship. No utility promises — just energy, memes and momentum. If you get the joke, you’re family.</p>
+    <p class="muted">0% Buy/Sell Tax • Liquidity Locked • Community-Owned</p>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>Tokenomics</h2>
+    <div class="grid cards">
+      <div class="card"><strong>Total Supply</strong><br>1,000,000,000 <span class="mono">BNNA</span></div>
+      <div class="card"><strong>Taxes</strong><br>0% Buy / 0% Sell</div>
+      <div class="card"><strong>Liquidity</strong><br>Locked 🔒</div>
+      <div class="card"><strong>Allocation</strong><br>100% Community — no team, no VCs</div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>How to Buy</h2>
+    <ol class="how">
+      <li>Open the Pump.fun link and connect your wallet.</li>
+      <li>Switch to the correct network; paste the contract if needed.</li>
+      <li>Choose the amount and confirm. Welcome to the jungle.</li>
+    </ol>
+    <div class="cta" style="margin-top:12px">
+      <a class="btn" href="https://pump.fun" target="_blank" rel="noopener">BUY BNNA</a>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>Roadmap</h2>
+    <div class="grid cards">
+      <div class="card">🌱 <strong>Phase 1:</strong> Pump.fun launch, memes everywhere</div>
+      <div class="card">🔥 <strong>Phase 2:</strong> Community growth, daily streams, contests</div>
+      <div class="card">💎 <strong>Phase 3:</strong> Tools/partners, listings push</div>
+      <div class="card">🌕 <strong>Phase 4:</strong> Global expansion — to the moon</div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>Live Stream</h2>
+    <p class="muted">Embed your YouTube/Kick/Twitch stream here during hype sessions.</p>
+    <div class="live">
+      <!-- Replace the src with your stream embed link -->
+      <iframe src="about:blank" allowfullscreen></iframe>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>Memes & Community</h2>
+    <div class="gallery">
+      <div class="ph">Drop meme #1 (replace)</div>
+      <div class="ph">Drop meme #2 (replace)</div>
+      <div class="ph">Drop meme #3 (replace)</div>
+    </div>
+    <p class="muted" style="margin-top:10px">Post your memes in Telegram — best ones get airdrops.</p>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>FAQ</h2>
+    <details open><summary>Is BNNA a serious project?</summary>
+      <p>It’s a serious meme. No utility promises. It’s about community, culture and momentum.</p>
+    </details>
+    <details><summary>Where do I find the contract?</summary>
+      <p>In the hero and footer. Always double-check before buying.</p>
+    </details>
+    <details><summary>How do I contribute?</summary>
+      <p>Create memes, shill on X, invite friends to TG, join live streams, and keep the vibe high.</p>
+    </details>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    © 2025 BANANA BLAST — Powered by the community. | CA: <span class="mono">PASTE_YOUR_CONTRACT_HERE</span>
+  </div>
+</footer>
+
+</body>
+</html>
